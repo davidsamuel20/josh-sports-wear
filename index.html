@@ -1482,16 +1482,17 @@
 }
 
 .pdp-close {
-  position: absolute; top: 14px; right: 14px;
-  width: 34px; height: 34px;
+  position: fixed; top: 24px; right: 24px;
+  width: 40px; height: 40px;
   border-radius: 50%;
   background: var(--bg-section);
   color: var(--text);
-  font-size: 16px;
+  font-size: 20px;
   display: flex; align-items: center; justify-content: center;
-  z-index: 10;
+  z-index: 1200;
   transition: background 0.15s, transform 0.15s;
   border: 1.5px solid var(--line);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 .pdp-close:hover { background: var(--line); transform: scale(1.1); }
 
@@ -1965,8 +1966,8 @@
 
   <!-- ====== PRODUCT DETAIL DIALOG ====== -->
   <div class="pdp-overlay" id="pdp-overlay">
+    <button class="pdp-close" id="pdp-close" aria-label="Close">✕</button>
     <div class="pdp-modal" id="pdp-modal" role="dialog" aria-modal="true">
-      <button class="pdp-close" id="pdp-close" aria-label="Close">✕</button>
       <div class="pdp-gallery">
         <div class="pdp-gallery-main">
           <img id="pdp-main-img" src="" alt="" />
