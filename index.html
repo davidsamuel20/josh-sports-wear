@@ -1643,7 +1643,7 @@
 
   <!-- PROMO BANNER -->
   <div class="promo-banner">
-    🏃‍♂️ Premium Performance Footwear &nbsp;|&nbsp; 🧦 Free Socks Box with every pair &nbsp;|&nbsp; Sizes UK 5–12 &nbsp;|&nbsp; Buy More → Save More!
+    🏃‍♂️ Premium Performance Footwear &nbsp;|&nbsp; 🧦 Socks also available &nbsp;|&nbsp; Sizes UK 5–12 &nbsp;|&nbsp; Buy More → Save More!
   </div>
 
   <!-- GLASSY HEADER -->
@@ -2322,7 +2322,7 @@
           <div class="shoe-category">${shoe.category}</div>
           <div class="shoe-name">${shoe.name}</div>
           <div class="shoe-desc">${shoe.description}</div>
-          <div class="socks-badge">🧦 Free Socks Box Included</div>
+          <div class="socks-badge">🧦 Socks also available</div>
           <div class="shoe-price-row">
             <span class="shoe-price">₹${shoe.priceINR.toLocaleString('en-IN')}</span>
             <span class="shoe-original">₹${shoe.originalPriceINR.toLocaleString('en-IN')}</span>
@@ -2529,7 +2529,7 @@
     const msg = encodeURIComponent(
       `👟 *NEW ORDER — Josh Sports Wear*\n\n*Shoes:*\n${shoeLines}\n\n*Total:* ₹${total.toLocaleString('en-IN')}` +
       (saving>0?`\n*Bulk Saving:* ₹${saving.toLocaleString('en-IN')}`:'')+
-      `\n🧦 *Free Socks Box${items.length>1?'es':''} Included*\n\n*Customer:*\n👤 ${data.name}\n📞 ${data.phone}\n📍 ${data.address}` +
+      `\n🧦 *Socks also available*\n\n*Customer:*\n👤 ${data.name}\n📞 ${data.phone}\n📍 ${data.address}` +
       (data.note?`\n📝 ${data.note}`:'')+
       `\n\n_Sent from Josh Sports Wear website_`
     );
@@ -2624,7 +2624,7 @@
       <ul class="pdp-features">
         ${shoe.features.map(f => `<li>${f}</li>`).join('')}
       </ul>` : ''}
-      <div class="socks-badge" style="margin:16px 0 8px;">🧦 Free Socks Box with Every Pair</div>
+      <div class="socks-badge" style="margin:16px 0 8px;">🧦 Socks also available</div>
       <div class="selector-label"><span>Color</span><span>${color.name}</span></div>
       <div class="color-dots" style="margin-bottom:16px;">
         ${shoe.colors.map((c, ci) =>
